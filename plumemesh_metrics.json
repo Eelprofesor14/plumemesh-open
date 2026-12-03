@@ -1,0 +1,47 @@
+{
+  "true_source_x_m": 142.0,
+  "true_source_y_m": 168.0,
+  "true_flux_kg_h": 14.5,
+  "est_source_x_m": 142.0,
+  "est_source_y_m": 167.5,
+  "est_flux_kg_h": 15.43,
+  "localization_error_m": 0.5,
+  "flux_error_pct": 6.43,
+  "uncalibrated_localization_error_m": 4.03,
+  "uncalibrated_flux_kg_h": 48.44,
+  "uncalibrated_flux_error_pct": 234.05,
+  "raw_drift_rmse_ppm": 16.75,
+  "compensated_drift_rmse_ppm": 0.84,
+  "drift_reduction_pct": 94.97,
+  "peak_plume_signal_ppm": 14.68,
+  "max_drift_offset_ppm": 22.29,
+  "annual_ch4_tonnes": 135.2,
+  "annual_co2e_tonnes_gwp20": 10815.0,
+  "pilot_6node_bom_usd": 235.0,
+  "per_node_bom_usd": 33.8,
+  "cost_per_tco2e_usd": 0.0217,
+  "convergence_hours": [
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0
+  ],
+  "convergence_loc_err_m": [
+    57.58,
+    57.58,
+    1.41,
+    0.71,
+    0.71,
+    0.5
+  ],
+  "convergence_flux_err_pct": [
+    70.73,
+    70.73,
+    11.28,
+    10.57,
+    10.57,
+    6.43
+  ]
+}
